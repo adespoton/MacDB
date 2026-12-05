@@ -33,5 +33,55 @@
     "description": "Community encyclopedia for Apple \u2014 4,708 articles covering hardware, software, company, and history.",
     "license": "CC-BY-SA",
     "notes": "Reference source. Adespoton is listed as an administrator."
+  },
+  "wikipedia-apple-inc": {
+    "title": "Apple Inc.",
+    "author": "Wikipedia contributors",
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "description": "Company overview article covering Apple Inc. history, products, leadership, and finances.",
+    "license": "CC-BY-SA",
+    "notes": "Used as company/entity reference.",
+    "type": "reference"
+  },
+  "github-ksherlock-ample": {
+    "title": "AMPLE",
+    "author": "ksherlock",
+    "url": "https://github.com/ksherlock/ample",
+    "description": "Apple Emulator Frontend for MAME \u2014 GitHub repository with source code, builds for macOS/Windows/Linux.",
+    "license": "See repository",
+    "notes": "539 commits, 129 stars, 8 forks. Topics: apple-ii, mame, mame-frontend, mame-launcher.",
+    "type": "software"
+  },
+  "macs-os-volume": {
+    "title": "Macs OS volume (/Volumes/Macs OS)",
+    "location": "/Volumes/Macs OS",
+    "description": "Collection of 113 emulator application bundles for Apple system software versions, each containing an emulator (Mini vMac or QEMU-PPC), disk images, and ROMs.",
+    "license": "See individual bundles",
+    "notes": "Covers 1983-2018 (System 0.97 through macOS 10.13.6) plus NeXTSTEP, OPENSTEP, A/UX, and Custom folders. Also contains Custom/ folder with Ernest (Basilisk II), GSplus (Apple IIgs), GS Dark Castle, ROM files, blank disk images, and 00SWList.txt emulator compatibility guide.",
+    "type": "emulator-collection"
+  },
+  "emulation-apple-volume": {
+    "title": "Emulation/Apple volume (/Volumes/Emulation/Apple)",
+    "location": "/Volumes/Emulation/Apple",
+    "description": "Massive tertiary collection of Apple software, firmware, documentation, and emulation resources. Contains Apple Developer CDs, ARPLE CDs, Tech Info CDs, complete Mac OS archive, ROM images, parts lists, compatibility charts, drivers, system enablers, startup chimes, and MAME configs.",
+    "license": "See individual items",
+    "notes": "Estimated hundreds of GB. ARPLE CDs alone are ~15GB of .7z files. This is a tertiary/reference collection \u2014 content indexed but not extracted into MacDB. ROM metadata from Mac_ROMs.zip parsed below (checksums only, no binaries copied).",
+    "type": "collection"
+  },
+  "mac-roms-zip": {
+    "title": "Mac_ROMs.zip",
+    "location": "/Volumes/Emulation/Apple/BIOSes/Mac_ROMs.zip",
+    "description": "Collection of 329 Apple Macintosh ROM images (68k and PowerPC) with descriptive filenames containing date, checksum, and model information.",
+    "license": "See individual items \u2014 Apple copyrighted ROMs, metadata only",
+    "notes": "209 ROM files. Metadata (date, checksum, model, size) extracted from filenames. No binary ROM images copied into MacDB.",
+    "type": "firmware-collection"
+  },
+  "gestalt-ids-rtf": {
+    "title": "Gestalt IDs.rtf",
+    "location": "/Volumes/Emulation/Apple/BIOSes/Gestalt IDs.rtf",
+    "description": "List of Macintosh gestaltMachineType response values mapping gestalt constants to numeric IDs and model names.",
+    "license": "See individual items",
+    "notes": "93 gestalt machine type IDs parsed from RTF.",
+    "type": "reference"
   }
 }

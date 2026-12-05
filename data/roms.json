@@ -548,7 +548,8 @@
     "codename": "Macintosh",
     "notes": "First Macintosh ever made. Boots System 0.8 - 3.4",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -616,7 +617,8 @@
     "codename": "Fat Mac",
     "notes": "Second Macintosh ever made.  Boots System 0.97 -  4.0",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -654,7 +656,8 @@
     "codename": "Lonely Hearts",
     "notes": "This ROM was buggy and had 2 revisions!  vMac can't boot from it.  The second revision (v3) is more recommended.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -730,7 +733,8 @@
     "codename": null,
     "notes": "This ROM's lower 128K is identical to v2, but the upper 128K contains the 12-point KanjiTalk font.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -768,7 +772,8 @@
     "codename": "Loud Harmonicas",
     "notes": "Best Mac Plus ROM, second revision from the original.  Good for vMac.  Boots System 3.0 - 7.5.5",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -807,7 +812,8 @@
     "codename": "Mac \u00b1, PlusPlus, Aladdin, Freeport, Maui, Chablis, Midnight Run",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -846,7 +852,8 @@
     "codename": "Little Big Mac, Milwaukee, Ikki, Cabernet, Reno, Becks, Paris, Uzi",
     "notes": "First Mac II ROM, had a memory problem.  This one is rare!  vMac won't boot it.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -885,7 +892,8 @@
     "codename": "Little Big Mac, Milwaukee, Ikki, Cabernet, Reno, Becks, Paris, Uzi",
     "notes": "Mac II ROM's revision",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -924,7 +932,8 @@
     "codename": "Spock, Stratos - Aurora, Cobra, Atlantic - Green Jade, Fafnir",
     "notes": "32-bit dirty' ROM, since it has code using 24-bit addressing.    'x' stands for the 68030 processor family, 'c' stands for 'compact.'   Apple used 'SE/30' to avoid the acronym 'SEx'",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -963,7 +972,8 @@
     "codename": "PlusPlus",
     "notes": "FDHD stands for 'Floppy Disk High Density' This mac was later called Macintosh SE Superdrive",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1002,7 +1012,8 @@
     "codename": "Aurora II, Cobra II, Pacific, Stingray",
     "notes": "In Basilisk, FPU must be enabled and AppleTalk is not supported.  This is a 32-bit clean ROM.  Boots System 4.1 - 7.6.1, except 7.1.x",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1041,7 +1052,8 @@
     "codename": "Esprit",
     "notes": "One of the first 'laptops'!",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1080,7 +1092,8 @@
     "codename": "Stealth, Blackbird, F-16, F-19, Four Square, IIxi, Zone 5, Weed-Whacker",
     "notes": "Emulation requires FPU and AppleTalk is not supported.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1119,7 +1132,8 @@
     "codename": "Oceanic, Ray Ban, Erickson, Raffica, Raffika",
     "notes": "In Basilisk II, AppleTalk is not supported.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1158,7 +1172,8 @@
     "codename": "XO",
     "notes": "The last 256k of the Macintosh Classic ROM is not included in the \"ROM Checksum\".   The \"ROM md5 Checksum\" is upon the entire 512k. It has the ability to boot from ROM by holding down cmd+opt+x+o at startup.  Limited support in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1197,7 +1212,8 @@
     "codename": "Pinball, Elsie (L-C), Prism",
     "notes": "AppleTalk is not supported in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1236,7 +1252,8 @@
     "codename": "Derringer, Asahi",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1275,7 +1292,8 @@
     "codename": "Montana, Apollo",
     "notes": "AppleTalk is not supported in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1314,7 +1332,8 @@
     "codename": null,
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1353,7 +1372,8 @@
     "codename": "LC II: Foster Farms",
     "notes": "AppleTalk is not supported in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1392,7 +1412,8 @@
     "codename": "Zydeco",
     "notes": "AppleTalk is not supported on Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1431,7 +1452,8 @@
     "codename": "Dartanian, DartanianLC, Monet, Hokusai",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1470,7 +1492,8 @@
     "codename": "Mac IIvx: Brazil",
     "notes": "Mac IIvx was the last of Mac II series.  AppleTalk may not be supported for emulation.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1509,7 +1532,8 @@
     "codename": "DBLite, Ansel",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1548,7 +1572,8 @@
     "codename": "Columbia, Slice",
     "notes": "Some software may not run correctly in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1587,7 +1612,8 @@
     "codename": "Vail, Route66",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1626,7 +1652,8 @@
     "codename": "Vail, Route66",
     "notes": "Boots 7.1.x, w/o sys enabler",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1665,7 +1692,8 @@
     "codename": "Speedbump 610",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1704,7 +1732,8 @@
     "codename": "Speedbump 650, Wombat",
     "notes": "Recommended ROM for Basilisk II, QEMU-M68k; Boots 7.5.3 w/o sys enabler",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1743,7 +1772,8 @@
     "codename": "Escher",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1782,7 +1812,8 @@
     "codename": "Hook",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1821,7 +1852,8 @@
     "codename": "Aladdin",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1860,7 +1892,8 @@
     "codename": "PDM",
     "notes": "Optional Intel 486DX2; Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1899,7 +1932,8 @@
     "codename": "Yeager",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1938,7 +1972,8 @@
     "codename": "PDM",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -1977,7 +2012,8 @@
     "codename": "Blackbird",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2016,7 +2052,8 @@
     "codename": "JeDI",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2055,7 +2092,8 @@
     "codename": "Crusader",
     "notes": "Boots 7.1.x, system enabler 405",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2094,7 +2132,8 @@
     "codename": "Tempest, Cyclone",
     "notes": null,
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2211,7 +2250,8 @@
     "codename": "PDM",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2250,7 +2290,8 @@
     "codename": "Dragonkid",
     "notes": "AppleTalk is reported to work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2289,7 +2330,8 @@
     "codename": "TrailBlazer",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2328,7 +2370,8 @@
     "codename": "PDM",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2406,7 +2449,8 @@
     "codename": "Omega",
     "notes": "Does not work in Basilisk II.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2445,7 +2489,8 @@
     "codename": "AJ, Malcolm",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2483,7 +2528,8 @@
     "codename": "Tsunami, Nitro, TNT, Catalyst",
     "notes": "This ROM is unstable when used with SheepShaver. Try turning on the 'ignoresegv' option and/or disabling JIT if you run into problems.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2521,7 +2567,8 @@
     "codename": "Tsunami, Nitro",
     "notes": "This ROM is unstable when used with SheepShaver. Try turning on the 'ignoresegv' option and/or disabling JIT if you run into problems.",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2638,7 +2685,8 @@
     "codename": "Epic",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2677,7 +2725,8 @@
     "codename": "Alchemy",
     "notes": "SheepShaver Compatible. Runs System 7.5.3 - 9.0.4",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2825,7 +2874,8 @@
     "codename": "Gazelle",
     "notes": "SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2902,7 +2952,8 @@
     "codename": "8600/9600: Nitro",
     "notes": "Recommended Old World ROM for use with SheepShaver.  Runs System 7.5.3 - 9.0.4",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -2940,7 +2991,8 @@
     "codename": "Nitro",
     "notes": "Recommended Old World ROM for use with SheepShaver.  Runs System 7.5.3 - 9.0.4",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -3014,7 +3066,8 @@
     "codename": "Gossamer",
     "notes": "SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -3123,7 +3176,8 @@
     "codename": "Wallstreet",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -3162,7 +3216,8 @@
     "codename": "Wallstreet PDQ",
     "notes": "Not SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -3200,7 +3255,8 @@
     "codename": "Gossamer Speedbunp",
     "notes": "SheepShaver Compatible",
     "sources": [
-      "mac_emulation_matrix"
+      "mac_emulation_matrix",
+      "emulation-apple-volume"
     ],
     "conflicts": [],
     "macroman": {
@@ -4888,6 +4944,2150 @@
     "sources": [
       "mac_emulation_matrix"
     ],
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-modplus-harp2-bin-unknown",
+    "name": "modplus-harp2.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/128k/modplus-harp2.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 163840,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-rominator-20150225-hi-bin-unknown",
+    "name": "rominator-20150225-hi.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/128k/rominator-20150225-hi.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 524288,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-rominator-20150225-lo-bin-unknown",
+    "name": "rominator-20150225-lo.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/128k/rominator-20150225-lo.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 524288,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341s0417-bin-unknown",
+    "name": "341s0417.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Macintosh Color Classic/341s0417.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341s0851-bin-unknown",
+    "name": "341s0851.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Macintosh IIvx-IIvi-Performa 600/341s0851.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341s0788-bin-unknown",
+    "name": "341s0788.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Macintosh Quadra 605-LC 475-575-Performa 475-575/341s0788.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-pmu-unknown",
+    "name": "PMU",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Powerbook 140-145-170/PMU.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 6144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-powerbook-160-pmu-bin-unknown",
+    "name": "Powerbook 160 PMU.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Powerbook 160-165-180/Powerbook 160 PMU.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 6144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-powerbook-180c-video-card-bin-unknown",
+    "name": "Powerbook 180c video card.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/1M/Powerbook 165c-180c/Powerbook 180c video card.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-342-0008-a-bin-unknown",
+    "name": "342-0008-a.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/256k/Macintosh II/342-0008-a.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4096,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-se30vrom-uk6-unknown",
+    "name": "se30vrom.uk6",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/256k/Macintosh SE30/se30vrom.uk6",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-344s0100-bin-unknown",
+    "name": "344s0100.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/512k/Macintosh IIsi/344s0100.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341s0850-bin-unknown",
+    "name": "341s0850.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/512k/Macintosh LC II/341s0850.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-twiggy-rom-unknown",
+    "name": "Twiggy.ROM",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/64k/Twiggy.ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-unitron-512-rom-unknown",
+    "name": "unitron_512.rom",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/64k/Unitron Mac 512/unitron_512.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341s0060-bin-unknown",
+    "name": "341s0060.bin",
+    "category": "68k",
+    "source_path": "Mac_ROMs/68k/CUDA ADB/341s0060.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4352,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-297-0323-a-radius-rocket-25i-v1-0-1991-bin-unknown",
+    "name": "297-0323-A Radius Rocket 25i v1.0 1991.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Accelerators/Radius Rocket 25i/297-0323-A Radius Rocket 25i v1.0 1991.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-rocket-25i-v1-0-295-0044-01-a-bin-unknown",
+    "name": "Radius Rocket 25i v1.0 295-0044-01-A.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Accelerators/Radius Rocket 25i/Radius Rocket 25i v1.0 295-0044-01-A.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-shiva-fastpath-5-1-1-0146-bin-unknown",
+    "name": "Shiva FastPath 5.1.1 0146.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Bridge routers/Shiva FastPath 5.1.1 0146.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-shiva-fastpath-5-1-1-0147-bin-unknown",
+    "name": "Shiva FastPath 5.1.1 0147.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Bridge routers/Shiva FastPath 5.1.1 0147.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-ql-2-2-bin-unknown",
+    "name": "QL_2.2.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/Applied Engineering QuadraLink/QL_2.2.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-csi-hurdler2-bin-unknown",
+    "name": "CSI_HURDLER2.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/CSI Hurdler II/CSI_HURDLER2.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-csi-hqs-3-09b-bin-unknown",
+    "name": "CSI_HQS_3.09B.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/CSI Hurdler Quad/CSI_HQS_3.09B.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0722-bin-unknown",
+    "name": "341-0722.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/Codename Livonia/341-0722.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0723-bin-unknown",
+    "name": "341-0723.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/Codename Livonia/341-0723.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-livonia-ers-1-4-2-pdf-unknown",
+    "name": "Livonia ERS 1.4.2.pdf",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/DMA Serial Cards/Codename Livonia/Livonia ERS 1.4.2.pdf",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 27182,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-armageddon-rom-unknown",
+    "name": "ARMageddon.ROM",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Development boards/ARMageddon.ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-armistice-rom-unknown",
+    "name": "ARMistice.ROM",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Development boards/ARMistice.ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-universal-rom-unknown",
+    "name": "Universal.ROM",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Development boards/Universal.ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-applecd-300-apl-1-9a-ic302-sony-cdu-561-bin-unknown",
+    "name": "AppleCD_300_APL-1.9A_IC302_Sony_CDU-561.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/External CD-ROM/AppleCD_300_APL-1.9A_IC302_Sony_CDU-561.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-applecd-sc-plus-apl-1-8d-fe6a-u303-sony-cdu-541-22-bin-unknown",
+    "name": "AppleCD_SC_Plus_APL-1.8d_FE6A_U303_Sony_CDU-541-22.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/External CD-ROM/AppleCD_SC_Plus_APL-1.8d_FE6A_U303_Sony_CDU-541-22.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0332-a-bin-unknown",
+    "name": "341-0332-a.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Keyboards/341-0332-a.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 1024,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-ip8021h-2173-bin-unknown",
+    "name": "ip8021h_2173.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Keyboards/ip8021h_2173.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 1024,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-nb-mio-16xhrevc-pn-700672-11-1989-national-instruments-bin-unknown",
+    "name": "NB-MIO-16XHREVC PN 700672-11 1989 National Instruments.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/NB-MIO-16XHREVC PN 700672-11 1989 National Instruments.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-3com-670-0210-02608c01c75c-bin-unknown",
+    "name": "3COM_670-0210_02608C01C75C.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/3Com Ethernet/3COM_670-0210_02608C01C75C.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-3com-670-0210-02608c02dc10-bin-unknown",
+    "name": "3COM_670-0210_02608C02DC10.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/3Com Ethernet/3COM_670-0210_02608C02DC10.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0740-applelctwistedpair-bin-unknown",
+    "name": "341-0740_AppleLCTwistedPair.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Apple Ethernet LC Twisted Pair/341-0740_AppleLCTwistedPair.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0842-applelcethernet-bin-unknown",
+    "name": "341-0842_AppleLCEthernet.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Apple Ethernet LC/341-0842_AppleLCEthernet.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-aenet1-unknown",
+    "name": "aenet1",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Apple Ethernet Nubus/aenet1",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-asante-lc-v1-1-bin-unknown",
+    "name": "ASANTE_LC_V1.1.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon LC/ASANTE_LC_V1.1.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-asante-maccon-nubus-mc3nb-bin-unknown",
+    "name": "ASANTE_MacCon_Nubus_MC3NB.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon Nubus MC3NB/ASANTE_MacCon_Nubus_MC3NB.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-asante-mc3nb-000094-22551b-024-09-a-u9-bin-unknown",
+    "name": "Asante_MC3NB_000094-22551B_024-09-A_U9.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon Nubus MC3NB/Asante_MC3NB_000094-22551B_024-09-A_U9.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-000094-600640-mcinb-asante-mcnb-reva-bin-unknown",
+    "name": "000094-600640 MciNB Asante MCNB RevA.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon Nubus/000094-600640 MciNB Asante MCNB RevA.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-5000118-00-01-bin-unknown",
+    "name": "5000118-00-01.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon SE30/5000118-00-01.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-000094-68f36a-mcilc-bin-unknown",
+    "name": "000094-68F36A MCiLC.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon i LC/000094-68F36A MCiLC.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-asante-maccon-lc-mcilc-1-1-bin-unknown",
+    "name": "ASANTE_MacCon_LC_MCiLC_1.1.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Asante MacCon i LC/ASANTE_MacCon_LC_MCiLC_1.1.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-danaport-e-ii-bin-unknown",
+    "name": "DANAPORT_E_II.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Dayna DaynaPort EII/DANAPORT_E_II.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-psl01-v2-0-741a-bin-unknown",
+    "name": "PSL01_V2.0_741a.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Dayna DaynaPort Pocket SCSIlink/PSL01_V2.0_741a.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-sl003-v1-3-2705-bin-unknown",
+    "name": "SL003_V1.3_2705.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Dayna DaynaPort SCSIlink/SL003_V1.3_2705.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-sl003-v1-3-52c1-bin-unknown",
+    "name": "SL003_V1.3_52c1.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Dayna DaynaPort SCSIlink/SL003_V1.3_52c1.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-sl003-v2-0-dcc6-bin-unknown",
+    "name": "SL003_V2.0_dcc6.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Dayna DaynaPort SCSIlink/SL003_V2.0_dcc6.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-160139-74s471-bin-unknown",
+    "name": "160139_74S471.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Farallon PhoneNET SE30/160139_74S471.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 256,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-innosys-306-009a-bin-unknown",
+    "name": "Innosys_306-009A.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Network cards/Innosys INSCC/Innosys_306-009A.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-107000-541b-ast-1987-mac286-rom-bin-unknown",
+    "name": "107000-541B AST 1987 Mac286 ROM.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/PC cards/AST Mac286/107000-541B AST 1987 Mac286 ROM.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-charlie-v3c-bin-unknown",
+    "name": "Charlie_V3C.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/PC cards/Dayna MacCharlie/Charlie_V3C.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-emily-v4-bin-unknown",
+    "name": "Emily_V4.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/PC cards/Dayna MacCharlie/Emily_V4.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-8510b-apl-bin-unknown",
+    "name": "8510B-APL.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple ImageWriter/8510B-APL.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-iint-0-bin-unknown",
+    "name": "lw_iint_0.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter II NT/lw_iint_0.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 262144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-iint-1-bin-unknown",
+    "name": "lw_iint_1.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter II NT/lw_iint_1.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 262144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-iint-2-bin-unknown",
+    "name": "lw_iint_2.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter II NT/lw_iint_2.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 262144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-iint-3-bin-unknown",
+    "name": "lw_iint_3.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter II NT/lw_iint_3.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 262144,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-0-bin-unknown",
+    "name": "lw_0.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter/lw_0.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-1-bin-unknown",
+    "name": "lw_1.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter/lw_1.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-2-bin-unknown",
+    "name": "lw_2.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter/lw_2.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lw-3-bin-unknown",
+    "name": "lw_3.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Printers/Apple LaserWriter/lw_3.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-adaptec-1719309-00b-bios-0ecf-2001-v4-3-aha-2930cu-mac-bin-unknown",
+    "name": "Adaptec_1719309-00B_BIOS_0ECF_2001_v4.3_AHA-2930CU-MAC.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/SCSI adapters/Adaptec/Adaptec_1719309-00B_BIOS_0ECF_2001_v4.3_AHA-2930CU-MAC.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 131072,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-micromirror-tm-v1-3-1990-1992-micronet-np-1m-cs2005-bin-unknown",
+    "name": "MicroMirror(tm) V1.3 1990-1992 MicroNet NP-1M CS2005.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/SCSI adapters/MicroMirror(tm) V1.3 1990-1992 MicroNet NP-1M CS2005.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-pli-qs-1-1-bin-unknown",
+    "name": "PLI_QS_1.1.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/SCSI adapters/PLI QuickSCSI/PLI_QS_1.1.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-543-0009-bin-unknown",
+    "name": "543-0009.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Sound cards/mediaVision Pro Audio Spectrum 16 Nubus/543-0009.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0650-01-se30-video-rom-bin-unknown",
+    "name": "341-0650-01 SE30 Video ROM.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/341-0650-01 SE30 Video ROM.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-113-32900-101-apple-mach64-bin-unknown",
+    "name": "113-32900-101 Apple MACH64.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/ATI Mach64/113-32900-101 Apple MACH64.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-113-32900-104-apple-mach64-bin-unknown",
+    "name": "113-32900-104 Apple MACH64.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/ATI Mach64/113-32900-104 Apple MACH64.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-apple-341-0660-high-resolution-display-card-630-4230-bin-unknown",
+    "name": "Apple_341-0660_High_Resolution_Display_Card_630-4230.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple High Resolution Video Card/Apple_341-0660_High_Resolution_Display_Card_630-4230.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-3410801-bin-unknown",
+    "name": "3410801.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 4-8/3410801.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0266-1-1-bin-unknown",
+    "name": "341-0266_1.1.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 8-24/Dolphin 8-24GC/341-0266_1.1.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0812-02-1-0-bin-unknown",
+    "name": "341-0812-02_1.0.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 8-24/Dolphin 8-24GC/341-0812-02_1.0.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-dolphin-1-0a16-bin-unknown",
+    "name": "Dolphin_1.0A16.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 8-24/Dolphin 8-24GC/Dolphin_1.0A16.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0801-02-1-0-1-bin-unknown",
+    "name": "341-0801-02_1.0.1.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 8-24/Trident 8-24/341-0801-02_1.0.1.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0868-bin-unknown",
+    "name": "341-0868.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh Display Card 8-24/Trident 8-24/341-0868.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0732-bin-unknown",
+    "name": "341-0732.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Macintosh II Portrait Video Card/341-0732.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4096,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-341-0245a-workstation-video-card-bin-unknown",
+    "name": "341-0245A_Workstation_Video_Card.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Apple Workstation Video card/341-0245A_Workstation_Video_Card.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4096,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-axxys24bitnavajo-bin-unknown",
+    "name": "axxys24bitnavajo.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Axxyss 24bit Navajo/axxys24bitnavajo.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-ixmicrotwinturbo-bin-unknown",
+    "name": "ixmicrotwinturbo.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/IXMicro Twin Turbo-128M2/ixmicrotwinturbo.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-twinturbo-128m8a-revision-3-8ab2-bin-unknown",
+    "name": "TwinTurbo 128M8A Revision 3.8Ab2.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/IXMicro Twin Turbo-128M8/TwinTurbo 128M8A Revision 3.8Ab2.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-procolor-ver60590-bin-unknown",
+    "name": "procolor_ver60590.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Lapis ProColor Server 8-16/procolor_ver60590.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lapis-ds2-bin-unknown",
+    "name": "Lapis_DS2.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/LapisTechnologies MacII Dual Page Display/Lapis_DS2.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-369c-rom-unknown",
+    "name": "369c.rom",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Micron-XCEED Technologies Color 30HR/369c.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-0390-bin-unknown",
+    "name": "0390.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Micron-XCEED Technologies MacroColor 30/0390.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-295-0070-03v2-0-radius24b-accel-bin-unknown",
+    "name": "295-0070-03v2.0_radius24b_accel.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius 24b/295-0070-03v2.0_radius24b_accel.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-color-pivot-rom-v2-2-u5-unknown",
+    "name": "Radius Color Pivot ROM V2.2.U5",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Pivot Card/Radius Color Pivot ROM V2.2.U5",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-color-pivot-rom-v2-6-u5-unknown",
+    "name": "Radius Color Pivot ROM V2.6.U5",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Pivot Card/Radius Color Pivot ROM V2.6.U5",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radiustv-bin-unknown",
+    "name": "RadiusTV.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius TV/RadiusTV.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-295-0029-01a-u18-v4-4-two-page-display-se-630-0046-c-bin-unknown",
+    "name": "Radius_295-0029-01A_U18_v4.4_Two_Page_Display_SE_630-0046-C.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Two Page Display SE/Radius_295-0029-01A_U18_v4.4_Two_Page_Display_SE_630-0046-C.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-295-0030-01a-u22-v4-4-two-page-display-se-630-0046-c-bin-unknown",
+    "name": "Radius_295-0030-01A_U22_v4.4_Two_Page_Display_SE_630-0046-C.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Two Page Display SE/Radius_295-0030-01A_U22_v4.4_Two_Page_Display_SE_630-0046-C.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-297-0129-d-u18-v4-1-two-page-display-630-0046-b-bin-unknown",
+    "name": "Radius_297-0129-D_U18_v4.1_Two_Page_Display_630-0046-B.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Two Page Display/Alt/Radius_297-0129-D_U18_v4.1_Two_Page_Display_630-0046-B.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-radius-297-0130-d-u22-v4-1-two-page-display-630-0046-b-bin-unknown",
+    "name": "Radius_297-0130-D_U22_v4.1_Two_Page_Display_630-0046-B.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Two Page Display/Alt/Radius_297-0130-D_U22_v4.1_Two_Page_Display_630-0046-B.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-tpd-v22-bin-unknown",
+    "name": "tpd_v22.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Radius Two Page Display/tpd_v22.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-24mx-v1-0-0002-2292-9209-bin-unknown",
+    "name": "24MX_V1.0_0002-2292_9209.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps 24Mx/24MX_V1.0_0002-2292_9209.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-rasterops24mxtv-bin-unknown",
+    "name": "rasterops24mxtv.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps 24MxTV/rasterops24mxtv.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-2548-0002-2632-bin-unknown",
+    "name": "2548-0002-2632.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps 24XLTV/2548-0002-2632.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-264-1914-bin-unknown",
+    "name": "264-1914.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps ColorBoard 264/264-1914.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-264-1915-bin-unknown",
+    "name": "264-1915.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps ColorBoard 264/264-1915.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-0002-2019-10-02-90-bin-unknown",
+    "name": "0002-2019_10-02-90.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/RasterOps Colorboard 264-SE30/0002-2019_10-02-90.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-lv-asi-4-00-bin-unknown",
+    "name": "lv_asi_4_00.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Sigma Designs L-View/lv_asi_4_00.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 16384,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-1003120-0001f-v1-27-bin-unknown",
+    "name": "1003120-0001F_V1.27.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Spectrum PDQ/1003120-0001F_V1.27.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-pdq-1-11-bin-unknown",
+    "name": "PDQ_1.11.BIN",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Spectrum PDQ/PDQ_1.11.BIN",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-specpdq-bin-unknown",
+    "name": "specpdq.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Spectrum PDQ/specpdq.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-1003067-0001d-11b-bin-unknown",
+    "name": "1003067-0001d.11b.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Spectrum8 Series III/1003067-0001d.11b.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-1003067-0001e-11b-bin-unknown",
+    "name": "1003067-0001e.11b.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Spectrum8 Series III/1003067-0001e.11b.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 32768,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-1003191-000d-v1-161-bin-unknown",
+    "name": "1003191-000D_V1.161.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/SuperMac Thunder 24/1003191-000D_V1.161.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 65536,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-viking-bin-unknown",
+    "name": "viking.bin",
+    "category": "Misc",
+    "source_path": "Mac_ROMs/Misc/Video cards/Viking Monochrome card/viking.bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 8192,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-2bef21b7-bandai-pippin-kinka-1-0-rom-unknown",
+    "name": "2BEF21B7 - Bandai Pippin (Kinka 1.0).ROM",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/2BEF21B7 - Bandai Pippin (Kinka 1.0).ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4194304,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-2bf65931-bandai-pippin-kinka-dev-rom-unknown",
+    "name": "2BF65931 - Bandai Pippin (Kinka Dev).ROM",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/2BF65931 - Bandai Pippin (Kinka Dev).ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 4194304,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-umax-supermac-c600-1996-01-26",
+    "name": "UMAX SuperMac C600",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/Mac clones/UMAX SuperMac C600 (1996-01-26) [!].bin",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1996-01-26",
+    "checksums": {},
+    "size": 4194304,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-1-1998-07-21",
+    "name": "Mac OS ROM 1.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1998-07-21 - Mac OS ROM 1.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1998-07-21",
+    "checksums": {},
+    "size": 1900274,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-1-2-1998-08-27",
+    "name": "Mac OS ROM 1.1.2",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1998-08-27 - Mac OS ROM 1.1.2.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1998-08-27",
+    "checksums": {},
+    "size": 1901826,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-2-1998-12-03",
+    "name": "Mac OS ROM 1.2",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1998-12-03 - Mac OS ROM 1.2.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1998-12-03",
+    "checksums": {},
+    "size": 2064564,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-2-1-1999-01-22",
+    "name": "Mac OS ROM 1.2.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-01-22 - Mac OS ROM 1.2.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-01-22",
+    "checksums": {},
+    "size": 2064548,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-4-1999-04-05",
+    "name": "Mac OS ROM 1.4",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-04-05 - Mac OS ROM 1.4.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-04-05",
+    "checksums": {},
+    "size": 1945332,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-6-1999-05-14",
+    "name": "Mac OS ROM 1.6",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-05-14 - Mac OS ROM 1.6.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-05-14",
+    "checksums": {},
+    "size": 1945746,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-2-5-1-1999-09-17",
+    "name": "Mac OS ROM 2.5.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-09-17 - Mac OS ROM 2.5.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-09-17",
+    "checksums": {},
+    "size": 3612648,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-3-0-1999-09-27",
+    "name": "Mac OS ROM 3.0",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-09-27 - Mac OS ROM 3.0.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-09-27",
+    "checksums": {},
+    "size": 2220334,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-1-8-1-1999-09-28",
+    "name": "Mac OS ROM 1.8.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/1999-09-28 - Mac OS ROM 1.8.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "1999-09-28",
+    "checksums": {},
+    "size": 2519706,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-3-7-2000-03-15",
+    "name": "Mac OS ROM 3.7",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2000-03-15 - Mac OS ROM 3.7.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2000-03-15",
+    "checksums": {},
+    "size": 2429782,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-3-8-2000-05-22",
+    "name": "Mac OS ROM 3.8",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2000-05-22 - Mac OS ROM 3.8.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2000-05-22",
+    "checksums": {},
+    "size": 2430398,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-6-1-2000-11-03",
+    "name": "Mac OS ROM 6.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2000-11-03 - Mac OS ROM 6.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2000-11-03",
+    "checksums": {},
+    "size": 2448470,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-7-5-1-2001-02-07",
+    "name": "Mac OS ROM 7.5.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2001-02-07 - Mac OS ROM 7.5.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2001-02-07",
+    "checksums": {},
+    "size": 3592686,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-8-4-2001-07-30",
+    "name": "Mac OS ROM 8.4",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2001-07-30 - Mac OS ROM 8.4.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2001-07-30",
+    "checksums": {},
+    "size": 2552522,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-9-0-1-2001-12-19",
+    "name": "Mac OS ROM 9.0.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2001-12-19 - Mac OS ROM 9.0.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2001-12-19",
+    "checksums": {},
+    "size": 2763530,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-9-1-1-2002-04-08",
+    "name": "Mac OS ROM 9.1.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2002-04-08 - Mac OS ROM 9.1.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2002-04-08",
+    "checksums": {},
+    "size": 2782414,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-9-6-1-2002-09-03",
+    "name": "Mac OS ROM 9.6.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2002-09-03 - Mac OS ROM 9.6.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2002-09-03",
+    "checksums": {},
+    "size": 2796422,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-9-8-1-2003-01-10",
+    "name": "Mac OS ROM 9.8.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2003-01-10 - Mac OS ROM 9.8.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2003-01-10",
+    "checksums": {},
+    "size": 2796422,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-mac-os-rom-10-2-1-2003-04-03",
+    "name": "Mac OS ROM 10.2.1",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/New World/2003-04-03 - Mac OS ROM 10.2.1.rom",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": "2003-04-03",
+    "checksums": {},
+    "size": 2796822,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
+    "conflicts": []
+  },
+  {
+    "id": "rom-emulapple-46001f1b-power-mac-9700-prototype-bad-dump-rom-unknown",
+    "name": "46001F1B - Power Mac 9700 Prototype (bad dump).ROM",
+    "category": "PowerPC",
+    "source_path": "Mac_ROMs/PowerPC/Old World/46001F1B - Power Mac 9700 Prototype (bad dump).ROM",
+    "source_archive": "BIOSes/Mac_ROMs.zip",
+    "date": null,
+    "checksums": {},
+    "size": 3145728,
+    "sources": [
+      "emulation-apple-volume",
+      "mac-roms-zip"
+    ],
+    "notes": "ROM image from Mac_ROMs.zip on /Volumes/Emulation/Apple. Metadata from filename only \u2014 binary not copied to MacDB.",
     "conflicts": []
   }
 ]
