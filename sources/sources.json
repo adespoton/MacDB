@@ -110,5 +110,14 @@
     "notes": "6 CDs from 1990-1992 plus Error Codes files. Versions 1.0, 1.3, 2.1, 3.0 plus Network & Communications 1.3.",
     "type": "technical-reference",
     "cd_count": 10
+  },
+  "mac-os-archive": {
+    "title": "Mac OS Archive (1983-Present)",
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS",
+    "description": "Complete Mac OS / macOS system software archive, 1983-Present. Organized by version/year. Contains disk images (.7z, .dmg, .img) for each system release.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "43 subdirectories from System Betas (1983) through macOS 26 (2025). Also includes NeXSTEP, OPENSTEP, A/UX, Rhapsody, Copland, and Mac OS CHDs for MAME.",
+    "type": "software-distribution",
+    "subdir_count": 54
   }
 }
