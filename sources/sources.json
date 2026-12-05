@@ -66,7 +66,10 @@
     "description": "Massive tertiary collection of Apple software, firmware, documentation, and emulation resources. Contains Apple Developer CDs, ARPLE CDs, Tech Info CDs, complete Mac OS archive, ROM images, parts lists, compatibility charts, drivers, system enablers, startup chimes, and MAME configs.",
     "license": "See individual items",
     "notes": "Estimated hundreds of GB. ARPLE CDs alone are ~15GB of .7z files. This is a tertiary/reference collection \u2014 content indexed but not extracted into MacDB. ROM metadata from Mac_ROMs.zip parsed below (checksums only, no binaries copied).",
-    "type": "collection"
+    "type": "collection",
+    "remaining_items_cataloged": 31,
+    "remaining_total_files": 28601,
+    "remaining_total_size_gb": 552.54
   },
   "mac-roms-zip": {
     "title": "Mac_ROMs.zip",
