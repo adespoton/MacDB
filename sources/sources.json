@@ -92,5 +92,14 @@
     "notes": "Covers 13 years (1989-2001). Each year has monthly Dev CDs plus catalogs. Also includes MacTech CD volumes 1-17.",
     "type": "software-distribution",
     "cd_count": 337
+  },
+  "arple-cds": {
+    "title": "ARPLE CDs (1989-1999)",
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs",
+    "description": "Apple reseller/partner price list and event CDs (ARPLE = Apple Reseller Price List Event), 1989-1999. Contains pricing, product info, partner materials.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "78 CDs spanning May 1989 through 1999. Internal, Reseller, Provider, and Partner variants.",
+    "type": "software-distribution",
+    "cd_count": 78
   }
 }
