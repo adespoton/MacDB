@@ -83,5 +83,14 @@
     "license": "See individual items",
     "notes": "93 gestalt machine type IDs parsed from RTF.",
     "type": "reference"
+  },
+  "apple-developer-cds": {
+    "title": "Apple Developer CDs (1989-2001)",
+    "location": "/Volumes/Emulation/Apple/1989-2001 Apple Developer CDs",
+    "description": "Apple Developer Connection (ADC) developer tool CDs organized by year and month, 1989-2001. Includes SDKs, system software, tools, documentation, and technical notes.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "Covers 13 years (1989-2001). Each year has monthly Dev CDs plus catalogs. Also includes MacTech CD volumes 1-17.",
+    "type": "software-distribution",
+    "cd_count": 337
   }
 }
