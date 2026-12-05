@@ -101,5 +101,14 @@
     "notes": "78 CDs spanning May 1989 through 1999. Internal, Reseller, Provider, and Partner variants.",
     "type": "software-distribution",
     "cd_count": 78
+  },
+  "apple-tech-info-cds": {
+    "title": "Apple Technical Information Source CDs (1990-1992)",
+    "location": "/Volumes/Emulation/Apple/1990-1992 Apple Tech Info CDs",
+    "description": "Apple Technical Information Source (TIS) CDs, 1990-1992. Technical reference material for developers and service providers.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "6 CDs from 1990-1992 plus Error Codes files. Versions 1.0, 1.3, 2.1, 3.0 plus Network & Communications 1.3.",
+    "type": "technical-reference",
+    "cd_count": 10
   }
 }
