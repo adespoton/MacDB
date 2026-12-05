@@ -1,0 +1,353 @@
+[
+  {
+    "id": "emu-lisaem",
+    "name": "LisaEm",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-mini-vmac",
+    "name": "Mini vMac",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pce-macplus",
+    "name": "PCE/macplus",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-clock-signal",
+    "name": "Clock Signal",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-mame",
+    "name": "MAME",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-snow",
+    "name": "Snow",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-shoebill",
+    "name": "ShoeBill",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-basilisk-ii",
+    "name": "Basilisk II",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-fusion-pc-via-dosbox",
+    "name": "Fusion PC (Via DOSBox)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-softmac-xp-via-wine",
+    "name": "SoftMac XP (via WINE)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-m68k",
+    "name": "QEMU-M68k",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-previous",
+    "name": "Previous",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-sheepshaver",
+    "name": "SheepShaver",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-dingusppc",
+    "name": "DingusPPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pearpc",
+    "name": "PearPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-ppc",
+    "name": "QEMU-PPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-m68k-utm",
+    "name": "QEMU-m68k / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-ppc-utm",
+    "name": "QEMU-PPC / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-x86-utm",
+    "name": "Qemu x86 / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-virtualpc-7-ppc",
+    "name": "VirtualPC 7 (PPC)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pcem",
+    "name": "PCem",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-86box",
+    "name": "86Box",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-virtualbox",
+    "name": "VirtualBox",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-vmware-fusion",
+    "name": "VMWare Fusion",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-vmware-player",
+    "name": "VMWare Player",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-parallels-desktop",
+    "name": "Parallels Desktop",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-utm-apple-virtualization-framework",
+    "name": "UTM / Apple Virtualization.framework",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  }
+]
