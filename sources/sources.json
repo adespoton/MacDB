@@ -128,5 +128,14 @@
     "notes": "15.3 MB PDF (version 1.6, zip deflate encoded). PDF text extraction tools not available locally \u2014 deeper content analysis pending. Contains Apple part numbers for 1984-era products.",
     "type": "parts-reference",
     "item_count": 1
+  },
+  "mac-compatibility-chart-1992": {
+    "title": "Mac Compatibility Chart (1992)",
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart",
+    "description": "1992 Apple Macintosh compatibility charts \u2014 which system software versions run on which Macintosh models.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "4 files: 2 ODF (spreadsheet) and 2 ODG (graphic/drawing) versions of compatibility charts #1 and #2. OpenDocument format \u2014 deeper content analysis pending.",
+    "type": "compatibility-reference",
+    "item_count": 5
   }
 }
