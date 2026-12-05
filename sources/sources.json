@@ -119,5 +119,14 @@
     "notes": "43 subdirectories from System Betas (1983) through macOS 26 (2025). Also includes NeXSTEP, OPENSTEP, A/UX, Rhapsody, Copland, and Mac OS CHDs for MAME.",
     "type": "software-distribution",
     "subdir_count": 54
+  },
+  "apple-parts-lists-1984": {
+    "title": "1984 Apple Parts Lists",
+    "location": "/Volumes/Emulation/Apple/1984 Apple Parts Lists.pdf",
+    "description": "1984 Apple Parts Lists PDF \u2014 Apple part numbers and component listings for Apple products from 1984.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "15.3 MB PDF (version 1.6, zip deflate encoded). PDF text extraction tools not available locally \u2014 deeper content analysis pending. Contains Apple part numbers for 1984-era products.",
+    "type": "parts-reference",
+    "item_count": 1
   }
 }
